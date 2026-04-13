@@ -1,0 +1,22 @@
+.card {
+    position: relative;
+    width: 400px;
+    height: 400px;
+    background-image: url("https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExZWxjdG4ydm5xZHNkYWIzYW5rNHFzcDNuZ29lOWdkanp5OGk2Y3RqNSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/TlK63Euc9KArc2a0kEw/giphy.gif");
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+.close-gif {
+position: absolute;
+top: 12px;
+right: 12px;
+width: 40px;
+height: 40px;
+border-radius: 100%;
+background-color: gray;
+opacity: 0.7;
+display: flex;
+justify-content: center;
+align-items: center;
+}

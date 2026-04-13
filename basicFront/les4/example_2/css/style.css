@@ -1,0 +1,37 @@
+.first {
+    height: 1000px;
+    background-image: url("https://images.photowall.com/products/58252/forest-fog-2.jpg?h=699&q=85https://images.photowall.com/products/58252/forest-fog-2.jpg?h=699&q=85");
+    background-size: cover;
+    background-attachment: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.second {
+    height: 100px;
+    background-color: white;
+    color: black;
+    padding: 40px;
+    font-size: x-large;
+}
+
+.heading {
+    font-size: 64px;
+    font-weight: bold;
+    color: white;
+    margin: 50px;
+}
+
+.third {
+    height: 1000px;
+      background-image: url("https://i0.wp.com/eos.org/wp-content/uploads/2024/02/fog-mountain-sunset.jpg?fit=1200%2C675&ssl=1");
+          background-size: cover;
+          background-attachment: fixed;
+
+
+}
+
+body {
+    margin: 0;
+}

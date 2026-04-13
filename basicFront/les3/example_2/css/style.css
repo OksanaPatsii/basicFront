@@ -1,0 +1,11 @@
+#second-paragraph {
+  background-color: lightpink;
+}
+.info {
+  color: lightslategray;
+  font-weight: bold;
+  font-style: italic;
+}
+.narrow {
+  width: 400px;
+}

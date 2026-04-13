@@ -1,0 +1,99 @@
+* {
+  font-family: "Trebuchet MS", sans-serif;
+  box-sizing: border-box;
+}
+
+.container-grid {
+  display: grid;
+  /* grid-template-columns: 50% 10% 15% 25%; */
+  grid-template-columns: 1fr 3fr 1fr 2fr;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 5px;
+}
+
+.grid-item {
+  background-color: lightgreen;
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+}
+
+.container-grid-min-max {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 5px;
+  grid-auto-rows: 80px;
+}
+
+.grid-item-adapt {
+  background-color: rgb(236, 111, 245);
+}
+
+.grid-item-pic {
+  background-image: url("https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Webb%27s_First_Deep_Field.jpg/960px-Webb%27s_First_Deep_Field.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.grid-item-flex {
+  background-color: chocolate;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.container-grid-area {
+  display: grid;
+  grid-template-areas:
+    "header header header nav"
+    "content content sun nav"
+    "content content planet nav"
+    "footer footer footer footer";
+  height: 600px;
+  width: 100%;
+}
+
+.header {
+  background-color: lightblue;
+  grid-area: header;
+}
+.content {
+  background-color: rgb(232, 219, 98);
+  grid-area: content;
+}
+
+.footer {
+  background-color: lightsalmon;
+  grid-area: footer;
+}
+
+.planet {
+  grid-area: planet;
+  background-color: violet;
+}
+
+.nav {
+  background-image: url("https://facts.museum/img/facts/2483.jpg");
+  background-size: cover;
+  background-position: center;
+  grid-area: nav;
+}
+
+.sun {
+  grid-area: sun;
+  background-image: url("https://images.ctfassets.net/hrltx12pl8hq/3PHSQUIo1jOzeug2XNNSjk/cb4f9c298aaf7dfc4a68e03d1e11f5fd/sun-images.jpg?fit=fill&w=1200&h=630");
+  background-size: cover;
+  background-position: center;
+}
+
+.header,
+.nav,
+.content,
+.footer,
+.planet,
+.sun {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

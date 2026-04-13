@@ -1,0 +1,27 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.content-gender {
+    margin-top: 10px;}
+
+    button {
+        cursor: pointer;
+        background-color: #994B90;
+        color: white;
+        border: none;
+        padding: 2px 5px;
+        border-radius: 2px;
+    }
+
+    button:hover {
+        background-color: #d913c2;
+        opacity: 0.8;
+    }

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Signup form</h1>
+
+    <form action="/home">
+        <p>
+            <label for="name">Name:</label>
+            <input id="name" type="text" placeholder="Enter your name..." required />
+        </p>
+
+        <p>
+            <label for="email">Email:</label>
+            <input id="email" type="email" placeholder="Enter your email..." required />
+        </p>
+
+        <p>
+            <label for="password">Password:</label>
+            <input id="password" type="password" placeholder="Enter your password..."
+                title="Anforderungen an das Passwort: Es muss mit einem Großbuchstaben in lateinischer oder kyrillischer Schrift beginnen, eine Ziffer enthalten, ein Sonderzeichen beinhalten und 8 Zeichen lang sein."
+                pattern="[A-Z](?=.*\d)(?=.*[a-zA-Z])(?=.*[@$!%*?&]).{7,}" required />
+        </p>
+
+        <p>
+            <label for="phone">Phone:</label>
+            <input id="phone" type="tel" placeholder="+179 025 122 25..." pattern="\+?[0-9]{3}-?[0-9]{3}-?[0-9]{4}"
+                required />
+        </p>
+
+        <p>
+            <label for="hobby">Hobby</label>
+            <select id="hobby" required>
+                <option value="">Choose your hobby</option>
+                <option value="chess">Chess</option>
+                <option value="music">Guitar</option>
+                <option value="music">Piano</option>
+                <option value="sport">Football</option>
+                <option value="other">Other</option>
+
+
+            </select>
+        </p>
+
+        <p>
+            <label for="agreement">I agree...</label>
+            <input id="agreement" type="checkbox">
+        </p>
+
+        <p>
+            <label for="male">Male</label>
+            <input type="radio" id="male" name="gender" required>
+
+            <label for="female">Female</label>
+            <input type="radio" id="female" name="gender">
+        </p>
+
+        <button type="reset">Reset</button>
+        <button type="submit">Sign Up</button>
+    </form>
+</body>
+
+</html>

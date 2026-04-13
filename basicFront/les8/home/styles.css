@@ -1,0 +1,104 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.header {
+  top: 0;
+  background-color: #d444eb;
+  height: 30px;
+  width: 100%;
+  position: fixed;
+  text-align: center;
+  padding: 20px;
+  font-size: 24px;
+}
+
+.gallery {
+    margin-top: 70px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 7px;
+    padding: 15px;
+}
+
+.character-card {
+    height: 350px;
+    /* width: 200px; */
+    border-radius:10px;
+    display:flex;
+    align-items:flex-end;
+    justify-content:center;
+    color: black;
+    font-size:35px;
+    font-weight:bold;
+    background-size:cover;
+    background-position:center;
+    box-shadow:0 4px 10px rgba(0,0,0,0.3);
+    transition:transform 0.3s;
+}
+.character-card:hover{
+    transform:scale(1.05);
+    height: 500px;
+    width: 300px;
+}
+
+ .mario {
+  background-image: url("https://static.wikia.nocookie.net/mario/images/f/fd/%D0%9C%D0%B0%D1%80%D0%B8%D0%BE_New_Super_Mario_Bros_U_Deluxe.png/revision/latest/scale-to-width-down/1000?cb=20201107151016&path-prefix=ru");
+  background-size: cover;
+  background-position: center;
+}
+
+.luigi {
+  background-image: url("https://static.wikia.nocookie.net/mario/images/9/9d/%D0%9B%D1%83%D0%B8%D0%B4%D0%B6%D0%B8_New_Super_Mario_Bros_U_Deluxe.png/revision/latest/scale-to-width-down/1000?cb=20201107151215&path-prefix=ru");
+  background-size: cover;
+  background-position: center;
+}
+
+.princess-peach {
+  background-image: url("https://static.wikia.nocookie.net/mario/images/9/9a/SuperMarioParty_%D0%9F%D0%B8%D1%87_2.png/revision/latest/scale-to-width-down/1000?cb=20201107151704&path-prefix=ru");
+  background-size: cover;
+  background-position: center;
+}
+
+.toad {
+  background-image: url("https://static.wikia.nocookie.net/mario/images/a/a8/%D0%A2%D0%BE%D0%B0%D0%B4%D0%B5%D1%82%D1%82%D0%B0.png/revision/latest/scale-to-width-down/1000?cb=20231115150043&path-prefix=ru");
+  background-size: cover;
+  background-position: center;
+}
+
+.bowser {
+  background-image: url("https://static.wikia.nocookie.net/mario/images/7/72/%D0%91%D0%BE%D1%83%D0%B7%D0%B5%D1%80NSMBUDX.png/revision/latest/scale-to-width-down/1000?cb=20201107151729&path-prefix=ru");
+  background-size: cover;
+  background-position: center;
+}
+
+.yoshi {
+  background-image: url("https://static.wikia.nocookie.net/mario/images/f/fa/%D0%99%D0%BE%D1%88%D0%B8_-_Mario_Party_10.png/revision/latest/scale-to-width-down/1000?cb=20201107152103&path-prefix=ru");
+  background-size: cover;
+  background-position: center;
+}
+
+.daisy {
+  background-image: url("https://static.wikia.nocookie.net/mario/images/5/5b/SuperMarioParty_%D0%94%D0%B5%D0%B9%D0%B7%D0%B8.png/revision/latest/scale-to-width-down/1000?cb=20201107151852&path-prefix=ru");
+  background-size: cover;
+  background-position: center;
+}
+
+.wario{
+  background-image: url("https://static.wikia.nocookie.net/mario/images/1/14/SMP%D0%92%D0%B0%D1%80%D0%B8%D0%BE.png/revision/latest/scale-to-width-down/1000?cb=20201107152558&path-prefix=ru");
+  background-size: cover;
+  background-position: center;
+}
+
+.waluigi {
+  background-image: url("https://static.wikia.nocookie.net/mario/images/2/29/SuperMarioParty_%D0%92%D0%B0%D0%BB%D1%83%D0%B8%D0%B4%D0%B6%D0%B8.png/revision/latest/scale-to-width-down/1000?cb=20201107152738&path-prefix=ru");
+  background-size: cover;
+  background-position: center;
+}
+
+.rosalina {
+  background-image: url("https://static.wikia.nocookie.net/mario/images/3/3a/%D0%A0%D0%BE%D0%B7%D0%B0%D0%BB%D0%B8%D0%BD%D0%B0-MPTop100.png/revision/latest/scale-to-width-down/1000?cb=20190731111104&path-prefix=ru");
+  background-size: cover;
+  background-position: center;
+}

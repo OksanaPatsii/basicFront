@@ -1,0 +1,41 @@
+* {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.btn {
+  border: none;
+  color: white;
+  padding: 7px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: grey;
+}
+
+.btn-change {
+  background-color: blueviolet;
+}
+
+.btn-create {
+  background-color: rgb(226, 113, 43);
+}
+
+.btn-change:hover {
+  background-color: rgb(170, 99, 236);
+}
+
+.btn-create:hover {
+  background-color: rgb(232, 131, 69);
+}
+
+/* этот класс применится если мы добавим его для элемента */
+
+.dom-desc {
+  font-style: italic;
+  font-weight: bold;
+  color: green;
+}
+
+img {
+  margin: 20px;
+  width: 300px;
+}

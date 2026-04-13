@@ -1,0 +1,36 @@
+ul {
+    list-style: none;
+    display: flex;
+    gap: 24px;
+}
+body {
+    margin: 0;
+}
+a {
+    color: white;
+    text-decoration: none;
+}
+
+.header a:hover {
+    color: red;
+}
+.header {
+    background-color: black;
+    height: 100px;
+    font-size: 20px;
+    background-image: url("../img/background.png");
+}
+
+.montserrat-regular {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.montserrat-heavy {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 800;
+  font-style: normal;
+}
